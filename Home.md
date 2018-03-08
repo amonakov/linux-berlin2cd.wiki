@@ -1,6 +1,6 @@
 ## Status info and Linux 4.15 kernel patches for the Marvell Armada 1500 mini SoC found in Google Chromecast (1st generation) and Valve Steam Link devices.
 
-This SoC is also referenced to as BG2CD, berlin2cd and MV88DE3005. In a few places it's predecessor's MV88DE3100 id is used.
+This SoC is also referenced to as BG2CD, berlin2cd and MV88DE3005. In a few places its predecessor's id MV88DE3100 is carried over from earlier development.
 
 I'm testing this on the Steam Link where replacement kernels can be loaded via [kexec](https://github.com/amonakov/kexec-module/). Devicetree board info: [berlin2cd-valve-steamlink.dts](https://github.com/amonakov/linux-berlin2cd/blob/4.15-berlin2cd/arch/arm/boot/dts/berlin2cd-valve-steamlink.dts).
 
@@ -14,6 +14,7 @@ Some patches are available on the [4.15-berlin2cd branch](https://github.com/amo
 - frame buffer and HDMI Tx
 - audio
 - hardware video decoding (Marvell Vmeta)
+- DMA controller
 - internal NAND flash controller
   - there's a patch by Antoine Ténart, but it seems it may become obsolete soon due to marvell_nand rework
   - access to internal flash is not required to have fun
@@ -21,6 +22,7 @@ Some patches are available on the [4.15-berlin2cd branch](https://github.com/amo
 ### Misc TODO
 - NFC (Near Field Communication) on SDIO
 - cpuidle and suspend
+  - pxa168_eth is missing pm hooks for suspend
 - cpufreq and voltage scaling (not terribly useful on the Link though)
   - 88PG868 voltage regulator
 - dw_wdt watchdog timeout seems to hang rather than reboot the device
