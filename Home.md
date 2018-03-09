@@ -24,7 +24,7 @@ Some patches are available on the [4.15-berlin2cd branch](https://github.com/amo
 - cpuidle and suspend
   - pxa168_eth is missing pm hooks for suspend
 - cpufreq and voltage scaling (not terribly useful on the Link though)
-  - 88PG868 voltage regulator
+  - 88PG868 voltage regulator: [patch](https://patchwork.kernel.org/patch/10269327/)
 - dw_wdt watchdog timeout seems to hang rather than reboot the device
 
 ### Driver exists, but not wired up in DT
