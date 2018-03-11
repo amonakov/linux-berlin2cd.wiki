@@ -4,7 +4,7 @@ This SoC is also referenced to as BG2CD, berlin2cd and MV88DE3005. In a few plac
 
 I'm testing this on the Steam Link where replacement kernels can be loaded via [kexec](https://github.com/amonakov/kexec-module/). Devicetree board info: [berlin2cd-valve-steamlink.dts](https://github.com/amonakov/linux-berlin2cd/blob/4.15-berlin2cd/arch/arm/boot/dts/berlin2cd-valve-steamlink.dts).
 
-Some patches are available on the [4.15-berlin2cd branch](https://github.com/amonakov/linux-berlin2cd/commits/4.15-berlin2cd):
+Some patches are available on the [4.15-berlin2cd-v2 branch](https://github.com/amonakov/linux-berlin2cd/commits/4.15-berlin2cd-v2) and [are being upstreamed](http://lists.infradead.org/pipermail/linux-arm-kernel/2018-March/565397.html):
 - netconsole support (accepted to 4.16 via net-next)
 - berlin2cd.dtsi updates (warnings, thermal sensor)
 - GPIO restart
